@@ -17,9 +17,9 @@ The study asks whether company fundamentals (quarterly revenue and gross margin)
 
 ## Main results
 
-- Only XGBoost on combined features ranks up days above chance: ROC-AUC 0.542 (95% block-bootstrap CI 0.515–0.571), which survives a Bonferroni correction.
+- XGBoost on combined features ranks up days slightly above chance: ROC-AUC 0.542 (95% block-bootstrap CI 0.515–0.571), significant after a Bonferroni correction in the main analysis but not in two robustness checks (ten test windows: 0.534; actual release dates: 0.527).
 - No setup is more accurate than always predicting "up".
-- Adding fundamentals helps XGBoost slightly (+0.024 macro-F1, p = 0.062) and does not help the other models.
+- Adding fundamentals gives no reliable improvement: +0.024 macro-F1 for XGBoost in the main analysis (p = 0.062), +0.011 with ten test windows and 0.000 with actual release dates; the other models do worse.
 
 ## Repository contents
 
@@ -30,6 +30,7 @@ The study asks whether company fundamentals (quarterly revenue and gross margin)
 | `data/` | Source price/revenue data and the model-ready dataset |
 | `results/` | Per-fold results, summary tables, statistical tests and per-day predictions |
 | `figures/` | Chapter 4 figures |
+| `robustness/` | Ten-window and actual-release-date checks: scripts, the 60 release dates with sources, and summaries |
 
 ## Reproducing
 
@@ -44,5 +45,7 @@ python analyze_accuracy_auc.py   # accuracy vs majority class, ROC-AUC intervals
 python run_supplementary.py      # Random Forest and SVM robustness check
 python analyze_supp.py
 ```
+
+The two robustness checks are in `robustness/`: `release_dates.csv` lists each quarter's actual release date and source, and `build_cp2_dataset.py` there rebuilds the dataset with those dates.
 
 This is an academic study of historical data. It is not investment advice.

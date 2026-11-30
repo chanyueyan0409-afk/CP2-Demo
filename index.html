@@ -177,9 +177,9 @@ footer{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:
 </header>
 
 <div class="findings" role="list">
-  <div class="finding" role="listitem"><div class="big">0.542</div><p><b>ROC-AUC for XGBoost on combined features.</b> It is the only setup whose 95% interval (0.515–0.571) stays above the 0.50 of a coin flip.</p></div>
+  <div class="finding" role="listitem"><div class="big">0.542</div><p><b>ROC-AUC for XGBoost on combined features.</b> The best setup, slightly above the 0.50 of a coin flip (95% interval 0.515–0.571), but not significant after correction in two robustness checks.</p></div>
   <div class="finding" role="listitem"><div class="big">53.8%</div><p><b>of test days closed higher.</b> No setup's accuracy beat the simple rule of predicting “up” every day.</p></div>
-  <div class="finding" role="listitem"><div class="big">+0.024</div><p><b>macro-F1 when XGBoost gets fundamentals on top of technical features</b> (p = 0.062). Logistic Regression and LSTM both do worse.</p></div>
+  <div class="finding" role="listitem"><div class="big">+0.024</div><p><b>macro-F1 when XGBoost gets fundamentals on top of technical features</b> (p = 0.062) in the main analysis, shrinking to zero when fundamentals enter on their actual release dates. Logistic Regression and LSTM both do worse.</p></div>
 </div>
 
 <section aria-labelledby="h-how">

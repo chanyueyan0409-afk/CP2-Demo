@@ -1,0 +1,13 @@
+variant,comparison,diff,p,improved
+folds10,Logistic Regression: Combined - Technical,-0.036339657637188716,0.05917497339897551,3/10
+folds10,Logistic Regression: Technical - Fundamental,0.1005709719960847,0.0078273728689507,8/10
+folds10,XGBoost: Combined - Technical,0.010736877905158254,0.18310833311510144,7/10
+folds10,XGBoost: Technical - Fundamental,0.020419628791881878,0.2531026516426475,6/10
+folds10,LSTM: Combined - Technical,-0.03402830659515921,0.08065334621810531,2/10
+folds10,LSTM: Technical - Fundamental,0.05635744048560072,0.0276668249769211,8/10
+folds10,XGBoost - Logistic Regression [Technical],0.014772345352653881,0.49114176751521554,6/10
+folds10,LSTM - Logistic Regression [Technical],-0.012933801820136249,0.6096615971901963,6/10
+folds10,XGBoost - Logistic Regression [Fundamental],0.09492368855685668,0.0001328240077710236,10/10
+folds10,LSTM - Logistic Regression [Fundamental],0.031279729690347716,0.28173088294108334,4/10
+folds10,XGBoost - Logistic Regression [Combined],0.061848880895000846,0.0007814944843142511,9/10
+folds10,LSTM - Logistic Regression [Combined],-0.01062245077810674,0.5735534306192422,4/10
